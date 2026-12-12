@@ -1,5 +1,7 @@
 # طابور العيادة | Clinic Queue C#
 
+> 🌐 **Portfolio:** [see this project in my 3D portfolio](https://thanoon-pro.netlify.app/app/clinic-queue) · [all my work](https://thanoon-pro.netlify.app/)
+
 نسخة C# مستقلة مستوحاة من تطبيق طابور العيادة. تستهدف Android وWindows من مشروع .NET MAUI واحد، بواجهة عربية من اليمين لليسار. لا تغيّر التطبيق الأصلي ولا تقرأ بياناته.
 
 ## تجربة الاستخدام
